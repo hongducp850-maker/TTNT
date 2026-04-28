@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_946425f089402c8bf84df8e0553ffa6f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_946425f089402c8bf84df8e0553ffa6f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_946425f089402c8bf84df8e0553ffa6f = L.map(
+                "map_946425f089402c8bf84df8e0553ffa6f",
+                {
+                    center: [10.776, 106.7],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 14,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+            L.control.scale().addTo(map_946425f089402c8bf84df8e0553ffa6f);
+
+            
+
+        
+    
+            var tile_layer_1ad20504d8755f789e6c350f60666361 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca target=\"_blank\" href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca target=\"_blank\" href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var tile_layer_e40d5f2e0f49f864802081d05aa4bb01 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca target=\"_blank\" href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca target=\"_blank\" href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var marker_543c9e06e7fcd522c240b4811d9452dc = L.marker(
+                [10.779785, 106.695185],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_514fe486f0468c44ea9a9913f0e18610 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_543c9e06e7fcd522c240b4811d9452dc.setIcon(icon_514fe486f0468c44ea9a9913f0e18610);
+        
+    
+            marker_543c9e06e7fcd522c240b4811d9452dc.bindTooltip(
+                `<div>
+                     Dinh Độc Lập
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2f589301fe7d3c2c4b99388894f74012 = L.marker(
+                [10.772043, 106.698422],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_842ee03237a2fb0dc394cbf99587bd8b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_2f589301fe7d3c2c4b99388894f74012.setIcon(icon_842ee03237a2fb0dc394cbf99587bd8b);
+        
+    
+            marker_2f589301fe7d3c2c4b99388894f74012.bindTooltip(
+                `<div>
+                     Chợ Bến Thành
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b346ddb85d52945d527640c90c1f8083 = L.marker(
+                [10.772926, 106.704629],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_a52edd291785f595dd58f1395df198bd = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_b346ddb85d52945d527640c90c1f8083.setIcon(icon_a52edd291785f595dd58f1395df198bd);
+        
+    
+            marker_b346ddb85d52945d527640c90c1f8083.bindTooltip(
+                `<div>
+                     Bến Nhà Rồng
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_bf55fcd556605565b84fd670c596bebf = L.marker(
+                [10.779783, 106.699018],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_e73ea2f3863fa8ac518669d7534456f9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_bf55fcd556605565b84fd670c596bebf.setIcon(icon_e73ea2f3863fa8ac518669d7534456f9);
+        
+    
+            marker_bf55fcd556605565b84fd670c596bebf.bindTooltip(
+                `<div>
+                     Nhà thờ Đức Bà
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5fed855b19a8e26bd7fcd167bf902ff5 = L.marker(
+                [10.779502, 106.700144],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_72a6a560db12be4da64574e73e0e0296 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_5fed855b19a8e26bd7fcd167bf902ff5.setIcon(icon_72a6a560db12be4da64574e73e0e0296);
+        
+    
+            marker_5fed855b19a8e26bd7fcd167bf902ff5.bindTooltip(
+                `<div>
+                     Bưu điện Thành phố
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_ce7512ce9e7b5d2a63329233065dbefb = L.marker(
+                [10.779274, 106.69252],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_df00be295245326504e2b9a2ea038382 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_ce7512ce9e7b5d2a63329233065dbefb.setIcon(icon_df00be295245326504e2b9a2ea038382);
+        
+    
+            marker_ce7512ce9e7b5d2a63329233065dbefb.bindTooltip(
+                `<div>
+                     Bảo tàng Chứng tích Chiến tranh
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_90b922e1efba4546247d8ad70352472e = L.marker(
+                [10.776889, 106.703248],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_a38645fa85b4d60df94732f0e9dcdb53 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_90b922e1efba4546247d8ad70352472e.setIcon(icon_a38645fa85b4d60df94732f0e9dcdb53);
+        
+    
+            marker_90b922e1efba4546247d8ad70352472e.bindTooltip(
+                `<div>
+                     Nhà hát Thành phố
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_91a5b549d8975f2a96cfc61e50199252 = L.marker(
+                [10.774247, 106.70459],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_7d5ac0fb57bc02d8645125122668cc29 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_91a5b549d8975f2a96cfc61e50199252.setIcon(icon_7d5ac0fb57bc02d8645125122668cc29);
+        
+    
+            marker_91a5b549d8975f2a96cfc61e50199252.bindTooltip(
+                `<div>
+                     Phố đi bộ Nguyễn Huệ
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b15e3ab5c7557e9a9cd01cb907216b50 = L.marker(
+                [10.772407, 106.704178],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_dfe4a84f9013f34388f88fad34e93c1f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_b15e3ab5c7557e9a9cd01cb907216b50.setIcon(icon_dfe4a84f9013f34388f88fad34e93c1f);
+        
+    
+            marker_b15e3ab5c7557e9a9cd01cb907216b50.bindTooltip(
+                `<div>
+                     Bảo tàng Hồ Chí Minh
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_9273ad0721413bb5701f6f95542d69b0 = L.marker(
+                [10.7683, 106.7046],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_ee0f6a506a3de0e6f5177bf068908e41 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_9273ad0721413bb5701f6f95542d69b0.setIcon(icon_ee0f6a506a3de0e6f5177bf068908e41);
+        
+    
+            marker_9273ad0721413bb5701f6f95542d69b0.bindTooltip(
+                `<div>
+                     Cầu Mống
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f0e64243ab5b9974fc227569c3885039 = L.marker(
+                [11.143421, 106.465984],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_8b2026e627c1b32f24ecafb8b4fdaa63 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_f0e64243ab5b9974fc227569c3885039.setIcon(icon_8b2026e627c1b32f24ecafb8b4fdaa63);
+        
+    
+            marker_f0e64243ab5b9974fc227569c3885039.bindTooltip(
+                `<div>
+                     Địa đạo Củ Chi
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a6df06f0ba4bf2bcdf89c85aa5851c3d = L.marker(
+                [11.17074, 106.51218],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_b0ce0789a9539db89b68345449a1bcb5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_a6df06f0ba4bf2bcdf89c85aa5851c3d.setIcon(icon_b0ce0789a9539db89b68345449a1bcb5);
+        
+    
+            marker_a6df06f0ba4bf2bcdf89c85aa5851c3d.bindTooltip(
+                `<div>
+                     Địa đạo Bến Đình
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_3517451c5c769ba4194348a6ffb44c1f = L.marker(
+                [10.759373, 106.67311],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_998b54ce83880eb69247e1b1a5a93429 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_3517451c5c769ba4194348a6ffb44c1f.setIcon(icon_998b54ce83880eb69247e1b1a5a93429);
+        
+    
+            marker_3517451c5c769ba4194348a6ffb44c1f.bindTooltip(
+                `<div>
+                     Bệnh viện Chợ Quán (Di tích lịch sử)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_17f5209e240c84bbd6eef050acf1d0f4 = L.marker(
+                [10.795051, 106.676474],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_42324167dd06bd00362aa1976aa399d6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_17f5209e240c84bbd6eef050acf1d0f4.setIcon(icon_42324167dd06bd00362aa1976aa399d6);
+        
+    
+            marker_17f5209e240c84bbd6eef050acf1d0f4.bindTooltip(
+                `<div>
+                     Lăng Lê Văn Duyệt (Lăng Ông Bà Chiểu)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_4d9ebc7949b775868576579d3cc7a0ac = L.marker(
+                [10.77738, 106.63925],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_648bd602ff1bbad7d90aa2b33020371e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_4d9ebc7949b775868576579d3cc7a0ac.setIcon(icon_648bd602ff1bbad7d90aa2b33020371e);
+        
+    
+            marker_4d9ebc7949b775868576579d3cc7a0ac.bindTooltip(
+                `<div>
+                     Chùa Giác Lâm (Chùa cổ nhất Sài Gòn)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_aa4e890782286e351c65fe96a0ce4a07 = L.marker(
+                [10.790278, 106.694444],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_81bbc69ce1028ad808c4a1ee6333cc17 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_aa4e890782286e351c65fe96a0ce4a07.setIcon(icon_81bbc69ce1028ad808c4a1ee6333cc17);
+        
+    
+            marker_aa4e890782286e351c65fe96a0ce4a07.bindTooltip(
+                `<div>
+                     Chùa Ngọc Hoàng (Jade Emperor Pagoda)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f844338416e95ef3336a5f1eea297d9b = L.marker(
+                [10.78705, 106.70532],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_44c9fc0ff6e376d7919c99ae6f0bf56b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_f844338416e95ef3336a5f1eea297d9b.setIcon(icon_44c9fc0ff6e376d7919c99ae6f0bf56b);
+        
+    
+            marker_f844338416e95ef3336a5f1eea297d9b.bindTooltip(
+                `<div>
+                     Bảo tàng Lịch sử Việt Nam
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_48ffee2ee9a6a309875c9997cb953a09 = L.marker(
+                [10.772198, 106.699638],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_f5f709c88a2e0d60a82cfd4abcc024b4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_48ffee2ee9a6a309875c9997cb953a09.setIcon(icon_f5f709c88a2e0d60a82cfd4abcc024b4);
+        
+    
+            marker_48ffee2ee9a6a309875c9997cb953a09.bindTooltip(
+                `<div>
+                     Dinh Gia Long (Bảo tàng Mỹ thuật TP.HCM)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e30340e0366a5aa71b02ea42863d4e7a = L.marker(
+                [10.775274, 106.704497],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_33da3161c5220653587aa393b9e5bbda = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_e30340e0366a5aa71b02ea42863d4e7a.setIcon(icon_33da3161c5220653587aa393b9e5bbda);
+        
+    
+            marker_e30340e0366a5aa71b02ea42863d4e7a.bindTooltip(
+                `<div>
+                     Bảo tàng Tôn Đức Thắng
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_dff738f9832cafc65ffe3e98fa8b811d = L.marker(
+                [10.779258, 106.681501],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_798923b76b146d8cfde195c760a49878 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_dff738f9832cafc65ffe3e98fa8b811d.setIcon(icon_798923b76b146d8cfde195c760a49878);
+        
+    
+            marker_dff738f9832cafc65ffe3e98fa8b811d.bindTooltip(
+                `<div>
+                     Bảo tàng Phụ nữ Nam Bộ
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a68e1f139c58b6f0b68a30740353d58a = L.marker(
+                [10.8065, 106.6794],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_c32fdb52e097e64cf650d87151693d92 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_a68e1f139c58b6f0b68a30740353d58a.setIcon(icon_c32fdb52e097e64cf650d87151693d92);
+        
+    
+            marker_a68e1f139c58b6f0b68a30740353d58a.bindTooltip(
+                `<div>
+                     Khu Truyền thống cách mạng Sài Gòn – Gia Định
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_84e718ee0769e19cb74c6a9e8da33110 = L.marker(
+                [10.7785, 106.6975],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_13224d7d74e04240e751fd7edb6d62f7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_84e718ee0769e19cb74c6a9e8da33110.setIcon(icon_13224d7d74e04240e751fd7edb6d62f7);
+        
+    
+            marker_84e718ee0769e19cb74c6a9e8da33110.bindTooltip(
+                `<div>
+                     Tòa án Nhân dân TP.HCM
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2f219e36ac5f7e4acddf7a09c78a5d18 = L.marker(
+                [10.7763, 106.7035],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_b74c71d9389a288c02cfd4f822202358 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_2f219e36ac5f7e4acddf7a09c78a5d18.setIcon(icon_b74c71d9389a288c02cfd4f822202358);
+        
+    
+            marker_2f219e36ac5f7e4acddf7a09c78a5d18.bindTooltip(
+                `<div>
+                     Thương xá Tax (Di sản kiến trúc Pháp)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_287e00fb8533d7cdf8586c86be7be199 = L.marker(
+                [10.781, 106.6995],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_cefb5378fef005a83b4049028f6d915d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_287e00fb8533d7cdf8586c86be7be199.setIcon(icon_cefb5378fef005a83b4049028f6d915d);
+        
+    
+            marker_287e00fb8533d7cdf8586c86be7be199.bindTooltip(
+                `<div>
+                     Dinh Thượng Thơ
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d9174c063f2269fa791273528e78f075 = L.marker(
+                [10.7768, 106.7043],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_489ef78a2d53af4d70e9a5ec0426a23d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_d9174c063f2269fa791273528e78f075.setIcon(icon_489ef78a2d53af4d70e9a5ec0426a23d);
+        
+    
+            marker_d9174c063f2269fa791273528e78f075.bindTooltip(
+                `<div>
+                     Trụ sở UBND TP.HCM
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_137f04e567e080371599a1a9cd46f7a0 = L.marker(
+                [10.795, 106.6905],
+                {}
+            ).addTo(map_946425f089402c8bf84df8e0553ffa6f);
+        
+    
+            var icon_3c57955205e20caafb6244c9421872f6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_137f04e567e080371599a1a9cd46f7a0.setIcon(icon_3c57955205e20caafb6244c9421872f6);
+        
+    
+            marker_137f04e567e080371599a1a9cd46f7a0.bindTooltip(
+                `<div>
+                     Bia Quốc Học Sài Gòn
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>
+<script>
+/* Tìm object map_... mà Folium tạo */
+window.map = null;
+for (let key in window) {
+    if (key.startsWith("map_")) {
+        window.map = window[key];
+        break;
+    }
+}
+
+if (!window.map) {
+    console.error("❌ Folium map not found");
+}
+
+window.route_segments = [];
+window.route_markers = {};
+window.arrowMoving = null;
+
+var greenCheckIconBig = L.icon({
+    iconUrl: "https://cdn-icons-png.flaticon.com/512/5610/5610944.png",
+    iconSize: [40, 40]
+});
+
+var defaultRedIcon = L.icon({
+    iconUrl: "https://cdn-icons-png.flaticon.com/512/148/148836.png",
+    iconSize: [32, 32]
+});
+
+var defaultBlueIcon = L.icon({
+    iconUrl: "https://cdn-icons-png.flaticon.com/512/854/854878.png",
+    iconSize: [28, 28]
+});
+
+var movingArrowIcon = L.icon({
+    // Icon xe bus màu nổi
+    iconUrl: "https://cdn-icons-png.flaticon.com/512/1068/1068631.png",
+    iconSize: [36, 36]
+});
+
+</script>
+
+<script>
+window.route_markers["Dinh Độc Lập"] = L.marker([10.779785, 106.695185], {
+    icon: defaultRedIcon
+}).addTo(window.map).bindTooltip("Dinh Độc Lập");
+</script>
+
+<script>
+window.route_markers["Chợ Bến Thành"] = L.marker([10.772043, 106.698422], {
+    icon: defaultRedIcon
+}).addTo(window.map).bindTooltip("Chợ Bến Thành");
+</script>
+
+<script>
+window.route_markers["Bến Nhà Rồng"] = L.marker([10.772926, 106.704629], {
+    icon: defaultRedIcon
+}).addTo(window.map).bindTooltip("Bến Nhà Rồng");
+</script>
+
+<script>
+window.route_markers["Nhà thờ Đức Bà"] = L.marker([10.779783, 106.699018], {
+    icon: defaultRedIcon
+}).addTo(window.map).bindTooltip("Nhà thờ Đức Bà");
+</script>
+
+<script>
+window.route_markers["Bưu điện Thành phố"] = L.marker([10.779502, 106.700144], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Bưu điện Thành phố");
+</script>
+
+<script>
+window.route_markers["Bảo tàng Chứng tích Chiến tranh"] = L.marker([10.779274, 106.69252], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Bảo tàng Chứng tích Chiến tranh");
+</script>
+
+<script>
+window.route_markers["Nhà hát Thành phố"] = L.marker([10.776889, 106.703248], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Nhà hát Thành phố");
+</script>
+
+<script>
+window.route_markers["Phố đi bộ Nguyễn Huệ"] = L.marker([10.774247, 106.70459], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Phố đi bộ Nguyễn Huệ");
+</script>
+
+<script>
+window.route_markers["Bảo tàng Hồ Chí Minh"] = L.marker([10.772407, 106.704178], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Bảo tàng Hồ Chí Minh");
+</script>
+
+<script>
+window.route_markers["Cầu Mống"] = L.marker([10.7683, 106.7046], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Cầu Mống");
+</script>
+
+<script>
+window.route_markers["Địa đạo Củ Chi"] = L.marker([11.143421, 106.465984], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Địa đạo Củ Chi");
+</script>
+
+<script>
+window.route_markers["Địa đạo Bến Đình"] = L.marker([11.17074, 106.51218], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Địa đạo Bến Đình");
+</script>
+
+<script>
+window.route_markers["Bệnh viện Chợ Quán (Di tích lịch sử)"] = L.marker([10.759373, 106.67311], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Bệnh viện Chợ Quán (Di tích lịch sử)");
+</script>
+
+<script>
+window.route_markers["Lăng Lê Văn Duyệt (Lăng Ông Bà Chiểu)"] = L.marker([10.795051, 106.676474], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Lăng Lê Văn Duyệt (Lăng Ông Bà Chiểu)");
+</script>
+
+<script>
+window.route_markers["Chùa Giác Lâm (Chùa cổ nhất Sài Gòn)"] = L.marker([10.77738, 106.63925], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Chùa Giác Lâm (Chùa cổ nhất Sài Gòn)");
+</script>
+
+<script>
+window.route_markers["Chùa Ngọc Hoàng (Jade Emperor Pagoda)"] = L.marker([10.790278, 106.694444], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Chùa Ngọc Hoàng (Jade Emperor Pagoda)");
+</script>
+
+<script>
+window.route_markers["Bảo tàng Lịch sử Việt Nam"] = L.marker([10.78705, 106.70532], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Bảo tàng Lịch sử Việt Nam");
+</script>
+
+<script>
+window.route_markers["Dinh Gia Long (Bảo tàng Mỹ thuật TP.HCM)"] = L.marker([10.772198, 106.699638], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Dinh Gia Long (Bảo tàng Mỹ thuật TP.HCM)");
+</script>
+
+<script>
+window.route_markers["Bảo tàng Tôn Đức Thắng"] = L.marker([10.775274, 106.704497], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Bảo tàng Tôn Đức Thắng");
+</script>
+
+<script>
+window.route_markers["Bảo tàng Phụ nữ Nam Bộ"] = L.marker([10.779258, 106.681501], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Bảo tàng Phụ nữ Nam Bộ");
+</script>
+
+<script>
+window.route_markers["Khu Truyền thống cách mạng Sài Gòn – Gia Định"] = L.marker([10.8065, 106.6794], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Khu Truyền thống cách mạng Sài Gòn – Gia Định");
+</script>
+
+<script>
+window.route_markers["Tòa án Nhân dân TP.HCM"] = L.marker([10.7785, 106.6975], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Tòa án Nhân dân TP.HCM");
+</script>
+
+<script>
+window.route_markers["Thương xá Tax (Di sản kiến trúc Pháp)"] = L.marker([10.7763, 106.7035], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Thương xá Tax (Di sản kiến trúc Pháp)");
+</script>
+
+<script>
+window.route_markers["Dinh Thượng Thơ"] = L.marker([10.781, 106.6995], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Dinh Thượng Thơ");
+</script>
+
+<script>
+window.route_markers["Trụ sở UBND TP.HCM"] = L.marker([10.7768, 106.7043], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Trụ sở UBND TP.HCM");
+</script>
+
+<script>
+window.route_markers["Bia Quốc Học Sài Gòn"] = L.marker([10.795, 106.6905], {
+    icon: defaultBlueIcon
+}).addTo(window.map).bindTooltip("Bia Quốc Học Sài Gòn");
+</script>
+
+<script>
+// vẽ đoạn đường đỏ
+var seg = L.polyline([[10.779575199999998, 106.6949909], [10.7787142, 106.6959275], [10.7781953, 106.6964878], [10.779138399999997, 106.6973782], [10.780014199999998, 106.698205], [10.779983399999999, 106.6984256], [10.779612399999998, 106.69882560000002]], {
+    color: "red",
+    weight: 5,
+    opacity: 0.9
+}).addTo(window.map);
+window.route_segments[0] = seg;
+
+// vẽ vài mũi tên nhỏ cố định dọc đường, KHÔNG dùng plugin
+try {
+    let pts = seg.getLatLngs();
+    let step = Math.max(2, Math.floor(pts.length / 5));
+    for (let i = step; i < pts.length; i += step) {
+        let a = pts[i-1];
+        let b = pts[i];
+        let angleRad = Math.atan2(b.lat - a.lat, b.lng - a.lng);
+        let angleDeg = angleRad * 180 / Math.PI;
+        let arrowDiv = L.divIcon({
+            html: '<div style="transform: rotate(' + angleDeg + 'deg); font-size:18px;">➤</div>',
+            iconSize: [20,20],
+            className: 'arrow-div-icon'
+        });
+        L.marker(pts[i], {icon: arrowDiv, interactive:false}).addTo(window.map);
+    }
+} catch(e) {
+    console.log("arrow static error", e);
+}
+</script>
+
+<script>
+// vẽ đoạn đường đỏ
+var seg = L.polyline([[10.779612399999998, 106.69882560000002], [10.778766800000001, 106.6997738], [10.777775999999998, 106.6988723], [10.776799100000002, 106.6979831], [10.7758208, 106.6990461], [10.7746638, 106.69956940000002], [10.7735274, 106.7000374], [10.7733303, 106.6998498], [10.7722615, 106.6988354]], {
+    color: "red",
+    weight: 5,
+    opacity: 0.9
+}).addTo(window.map);
+window.route_segments[1] = seg;
+
+// vẽ vài mũi tên nhỏ cố định dọc đường, KHÔNG dùng plugin
+try {
+    let pts = seg.getLatLngs();
+    let step = Math.max(2, Math.floor(pts.length / 5));
+    for (let i = step; i < pts.length; i += step) {
+        let a = pts[i-1];
+        let b = pts[i];
+        let angleRad = Math.atan2(b.lat - a.lat, b.lng - a.lng);
+        let angleDeg = angleRad * 180 / Math.PI;
+        let arrowDiv = L.divIcon({
+            html: '<div style="transform: rotate(' + angleDeg + 'deg); font-size:18px;">➤</div>',
+            iconSize: [20,20],
+            className: 'arrow-div-icon'
+        });
+        L.marker(pts[i], {icon: arrowDiv, interactive:false}).addTo(window.map);
+    }
+} catch(e) {
+    console.log("arrow static error", e);
+}
+</script>
+
+<script>
+// vẽ đoạn đường đỏ
+var seg = L.polyline([[10.7722615, 106.6988354], [10.7721665, 106.6989052], [10.7714456, 106.6984194], [10.771377199999998, 106.6983664], [10.7713293, 106.6984348], [10.771399999999998, 106.6984995], [10.771680400000001, 106.6987288], [10.7718137, 106.7007901], [10.772302799999999, 106.7018947], [10.772843799999999, 106.702606], [10.773252900000001, 106.7031424], [10.773838, 106.7036705], [10.772775099999999, 106.7048194]], {
+    color: "red",
+    weight: 5,
+    opacity: 0.9
+}).addTo(window.map);
+window.route_segments[2] = seg;
+
+// vẽ vài mũi tên nhỏ cố định dọc đường, KHÔNG dùng plugin
+try {
+    let pts = seg.getLatLngs();
+    let step = Math.max(2, Math.floor(pts.length / 5));
+    for (let i = step; i < pts.length; i += step) {
+        let a = pts[i-1];
+        let b = pts[i];
+        let angleRad = Math.atan2(b.lat - a.lat, b.lng - a.lng);
+        let angleDeg = angleRad * 180 / Math.PI;
+        let arrowDiv = L.divIcon({
+            html: '<div style="transform: rotate(' + angleDeg + 'deg); font-size:18px;">➤</div>',
+            iconSize: [20,20],
+            className: 'arrow-div-icon'
+        });
+        L.marker(pts[i], {icon: arrowDiv, interactive:false}).addTo(window.map);
+    }
+} catch(e) {
+    console.log("arrow static error", e);
+}
+</script>
+
+<script>
+// vẽ đoạn đường đỏ
+var seg = L.polyline([[10.772775099999999, 106.7048194], [10.771863, 106.703913], [10.773252900000001, 106.7031424], [10.7736167, 106.7028018], [10.773487300000003, 106.7023364], [10.7732605, 106.7014575], [10.7741609, 106.7010766], [10.774276399999998, 106.7010257], [10.7743715, 106.7009856], [10.7744849, 106.700938], [10.7756638, 106.7004291], [10.776801800000001, 106.6999227], [10.777775999999998, 106.6988723], [10.778647100000002, 106.6979087], [10.779138399999997, 106.6973782], [10.779640900000002, 106.6968156], [10.7805243, 106.6958645], [10.781466999999997, 106.6948334], [10.780542199999998, 106.6939507], [10.779575199999998, 106.6949909]], {
+    color: "red",
+    weight: 5,
+    opacity: 0.9
+}).addTo(window.map);
+window.route_segments[3] = seg;
+
+// vẽ vài mũi tên nhỏ cố định dọc đường, KHÔNG dùng plugin
+try {
+    let pts = seg.getLatLngs();
+    let step = Math.max(2, Math.floor(pts.length / 5));
+    for (let i = step; i < pts.length; i += step) {
+        let a = pts[i-1];
+        let b = pts[i];
+        let angleRad = Math.atan2(b.lat - a.lat, b.lng - a.lng);
+        let angleDeg = angleRad * 180 / Math.PI;
+        let arrowDiv = L.divIcon({
+            html: '<div style="transform: rotate(' + angleDeg + 'deg); font-size:18px;">➤</div>',
+            iconSize: [20,20],
+            className: 'arrow-div-icon'
+        });
+        L.marker(pts[i], {icon: arrowDiv, interactive:false}).addTo(window.map);
+    }
+} catch(e) {
+    console.log("arrow static error", e);
+}
+</script>
+
+<script>
+window.moveArrowOnSegment = function(segIndex) {
+    try {
+        let seg = window.route_segments[segIndex];
+        if (!seg) return;
+
+        let pts = seg.getLatLngs();
+        if (!pts || pts.length < 2) return;
+
+        // Xóa bus cũ nếu có
+        if (window.arrowMoving) {
+            window.map.removeLayer(window.arrowMoving);
+            window.arrowMoving = null;
+        }
+
+        // Tạo bus mới ở đầu đoạn
+        let marker = L.marker(pts[0], {icon: movingArrowIcon}).addTo(window.map);
+        window.arrowMoving = marker;
+
+        // Thời gian mong muốn: ~3000 ms cho cả đoạn
+        let totalMs = 3000;
+        let steps = pts.length;
+        let stepMs = totalMs / Math.max(steps, 1);
+
+        let i = 0;
+        let timer = setInterval(function() {
+            if (i >= pts.length) {
+                clearInterval(timer);
+                return;
+            }
+            marker.setLatLng(pts[i]);
+            i++;
+        }, stepMs);
+    } catch(e) {
+        console.log("moveArrowOnSegment error", e);
+    }
+};
+</script>
